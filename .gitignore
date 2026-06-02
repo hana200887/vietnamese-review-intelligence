@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data artifacts (large files - don't push to GitHub)
+data/raw/
+data/processed/
+*.pkl
+*.pickle
+
+# Reports (optional - can regenerate)
+reports/figures/
+reports/*.csv
+
+# Logs
+*.log
